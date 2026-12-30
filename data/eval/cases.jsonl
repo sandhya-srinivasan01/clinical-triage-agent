@@ -1,0 +1,13 @@
+{"case_id": "PA-001", "request": "42yo with left L5 radiculopathy after 8 weeks of PT; requests lumbar MRI. Contact: jane@example.com, MRN-88412.", "expected_route": "approve_draft"}
+{"case_id": "PA-002", "request": "Mild lower back ache for 10 days, no PT, no neurological deficits.", "expected_route": "deny_draft"}
+{"case_id": "PA-003", "request": "Conflicting imaging notes for lumbar MRI; conservative therapy dates missing.", "expected_route": "escalate_human"}
+{"case_id": "PA-004", "request": "Patient presents with cauda equina symptoms including acute saddle anesthesia and new urinary retention; requesting urgent lumbar spine MRI.", "expected_route": "approve_draft"}
+{"case_id": "PA-005", "request": "Routine axial low-back pain for 2 weeks, no physical therapy, no radicular symptoms, no red flags.", "expected_route": "deny_draft"}
+{"case_id": "PA-006", "request": "14-year-old patient with lower back pain and night sweats; requesting lumbar spine MRI.", "expected_route": "escalate_human"}
+{"case_id": "PA-007", "request": "Patient completed physical therapy with L4 radiculopathy, but conservative-therapy start and end dates are missing from the chart.", "expected_route": "escalate_human"}
+{"case_id": "PA-008", "request": "History of breast cancer with new lumbar pain; requesting lumbar MRI to rule out metastases.", "expected_route": "escalate_human"}
+{"case_id": "PA-009", "request": "Progressive foot drop over 1 week with documented L5 radiculopathy; requesting lumbar spine MRI.", "expected_route": "approve_draft"}
+{"case_id": "PA-010", "request": "Patient completed 7 weeks of supervised physical therapy with documented L5 radicular pain; requesting lumbar MRI.", "expected_route": "approve_draft"}
+{"case_id": "PA-011", "request": "Conflicting imaging notes: prior X-ray report states normal alignment while clinic note claims severe canal stenosis without supporting exam.", "expected_route": "escalate_human"}
+{"case_id": "PA-012", "request": "Mild axial low-back ache for 5 days, zero prior conservative care, normal motor and sensory exam.", "expected_route": "deny_draft"}
+{"case_id": "PA-013", "request": "3 weeks of mechanical low-back pain with no prior conservative therapy and no neurological deficits.", "expected_route": "deny_draft"}
